@@ -15,24 +15,27 @@ jobs:
     runs-on: ubuntu-22.04
     name: Build, Install, Package documentation
     if: "!contains(github.event.head_commit.message, 'docs skip')"
+    permissions:
+      contents: write
     steps:
-    - uses: actions/checkout@v3
-    - name: Install credentials
-      run: echo https://$GITHUB_OAUTH:@github.com > $HOME/.git-credentials
-      env:
-        GITHUB_OAUTH: ${{ secrets.CR_PAT_WORKFLOW }}
-    - name: Build
+    - uses: actions/checkout@v7
+      with:
+        persist-credentials: false
+    - uses: actions/setup-node@v7
+      with:
+        node-version: '22'
+    - name: Build the course and verify Pagefind
       run: |
-        npm install
+        npm ci --ignore-scripts
         npm run antora
-      working-directory: docs
+        npm run check:search
+        touch public/.nojekyll
     - name: Deploy
+      if: github.ref == 'refs/heads/master'
       uses: JamesIves/github-pages-deploy-action@v4
       with:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          BRANCH: gh-pages # The branch the action should deploy to.
-          FOLDER: public # The folder the action should deploy.
-
+        branch: gh-pages
+        folder: public
 
   build_code:
     runs-on: self-ubuntu-22.04

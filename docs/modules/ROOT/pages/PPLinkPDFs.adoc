@@ -1,13 +1,14 @@
+= Lecture slides
 
-link:./ppt/Session1_ParallelProgramming_Introduction.pdf[Session1 ParallelProgramming Introduction]
+xref:attachment$Session1_ParallelProgramming_Introduction.pdf[Session1 ParallelProgramming Introduction]
 
-link:./ppt/Session2_ParallelProgramming_MPI.pdf[Session2 Parallel Programming MPI]
+xref:attachment$Session2_ParallelProgramming_MPI.pdf[Session2 Parallel Programming MPI]
 
-link:./ppt/Session3_ParallelProgramming_HybridOpenMP_MPI.pdf[Session3 Parallel Programming Hybrid]
+xref:attachment$Session3_ParallelProgramming_HybridOpenMP_MPI.pdf[Session3 Parallel Programming Hybrid]
 
-link:./ppt/Session4_ParallelProgramming_Cuda.pdf[Session4 Parallel Programming CUDA]
+xref:attachment$Session4_ParallelProgramming_Cuda.pdf[Session4 Parallel Programming CUDA]
 
-link:./ppt/Session5_ParallelProgramming_HIP.pdf[Session5 Parallel Programming HIP]
+xref:attachment$Session5_ParallelProgramming_HIP.pdf[Session5 Parallel Programming HIP]
 
-link:./ppt/Session6_ParallelProgramming_Specx.pdf[Session6 Parallel Programming Specx]
+xref:attachment$Session6_ParallelProgramming_Specx.pdf[Session6 Parallel Programming Specx]
 

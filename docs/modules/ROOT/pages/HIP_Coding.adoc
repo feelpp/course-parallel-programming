@@ -24,7 +24,6 @@ include::ROOT:example$src/HIP/Array_Addition/01_array_addition_cpu.cpp[indent=0]
 ----
 include::ROOT:example$src/HIP/Array_Addition/02_array_addition_gpu.cpp[indent=0]
 ----
-****
 
 .Code Array Addition Device GPU
 [source,cpp]
@@ -68,6 +67,7 @@ include::ROOT:example$src/HIP/Matrix_Summation/03_matrix_summation_GPU_2D2D_2D1D
 
 
 ****
+
 .*Profiling Performance*
 ****
 ADD SOME RESULTS

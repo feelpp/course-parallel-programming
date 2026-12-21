@@ -1,14 +1,14 @@
-#! /bin/sh
+#!/bin/bash
+set -euo pipefail
 
-dir=${1:-.}
-for i in $(find $dir -name "*.adoc" | grep pages ); do 
-    if grep ":page-jupyter:" $i; then   
-        echo "Generating Jupyter Notebook for $i: "
-        ipynb=$(echo $i | sed 's/.*\/pages\///' )
-        dir=$(dirname $ipynb)
-        mkdir -p jupyter/$dir
-        echo "generating jupyter/$dir/$(basename $ipynb .adoc).ipynb..."
-        pwd
-        asciidoctor -r asciidoctor-jupyter -b jupyter $i -o jupyter/$dir/$(basename $ipynb .adoc).ipynb
-    fi; 
-done
+module=${1:?Pass a course module directory}
+output=jupyter/${module##*/}
+mkdir -p "$output"
+while IFS= read -r -d '' page; do
+    if grep -q '^:page-jupyter:' "$page"; then
+        relative=${page#"$module/pages/"}
+        notebook="$output/${relative%.adoc}.ipynb"
+        mkdir -p "$(dirname "$notebook")"
+        asciidoctor -r asciidoctor-jupyter -b jupyter "$page" -o "$notebook"
+    fi
+done < <(find "$module/pages" -name '*.adoc' -type f -print0)

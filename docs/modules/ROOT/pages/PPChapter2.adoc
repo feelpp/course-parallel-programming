@@ -1,4 +1,4 @@
-=== 2. Programming interface for parallel computing
+= Programming interface for parallel computing
 
 *MPI, OpenMP two complementary parallelization models.*
 [.text-justify]
@@ -1907,7 +1907,7 @@ a|
 
 a|
 
-|
+\|
 
 
 |0
@@ -1924,7 +1924,7 @@ a|
 |1
 a|
 
-||
+\|\|
 
 
 |0
