@@ -4,14 +4,20 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>DPU (DATA Processing Unit) :: Parallel Programming</title>
-    <link rel="canonical" href="https://feelpp.github.io/parallel-programming/parallel-programming/architectures/PPChapter1_DPU.html">
-    <meta name="generator" content="Antora 3.1.10">
-    <link rel="stylesheet" href="../../_/css/site.css">
+    <link rel="canonical" href="https://feelpp.github.io/course-parallel-programming/parallel-programming/architectures/PPChapter1_DPU.html">
+    <meta name="generator" content="Antora 3.2.3">
+<link rel="stylesheet" href="../../_/css/site.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  @media screen and (min-width: 1024px) {
+    .navbar-template-project .search-results.pagefind-results {
+      right: 0;
+      left: auto;
+    }
+  }
+</style>
 <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
 <script>!function(l,p){if(l.protocol!==p&&l.host=="docs.antora.org"){l.protocol=p}else if(/\.gitlab\.io$/.test(l.host)){l.replace(p+"//docs.antora.org"+l.pathname.substr(l.pathname.indexOf("/",1))+l.search+l.hash)}}(location,"https:")</script>
-
-<script src="../../_/js/vendor/tabs-block-extension.js"></script>
-<script src="../../_/js/vendor/tabs-block-behavior.js"></script>
 
 
 
@@ -99,9 +105,9 @@ MathJax.Hub.Config({
     <nav class="navbar navbar-expand-sm bg-dark navbar-dark navbar-template-project" style="border-top: 4px solid #9E9E9E">
         <div class="navbar-brand">
             <div class="navbar-item feelpp-logo">
-                <a href="https://feelpp.github.io/parallel-programming">Parallel Programming</a>
+                <a href="../../">Parallel Programming</a>
             </div>
-            <button class="navbar-burger" data-target="topbar-nav">
+            <button class="navbar-burger" data-target="topbar-nav" aria-label="Menu" aria-controls="topbar-nav">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -110,11 +116,14 @@ MathJax.Hub.Config({
 
         <div id="topbar-nav" class="navbar-menu">
             <div class="navbar-end">
-                <div class="navbar-item">
-                    <a href="https://docs.feelpp.org/">Documentation Reference</a>
+                <div class="navbar-item search hide-for-print">
+                    <form class="search" role="search">
+                        <input type="text" class="query" id="search-query" autocomplete="off"
+                            placeholder="Search…" aria-label="Search this course">
+                    </form>
                 </div>
                 <div class="navbar-item has-dropdown is-hoverable download-item">
-                    <div class="navbar-item"><a href="https://docs.feelpp.org/user/latest/install/index.html" class="download-btn">Get Feel++</a></div>
+                    <div class="navbar-item"><a href="https://docs.feelpp.org/user/latest/install/index.html" class="download-btn">Get Feel++</a></div></div>
                 </div>
                 <div class="navbar-item">
                     <a class="navbar-brand"  href="https://www.cemosis.fr">
@@ -169,9 +178,6 @@ MathJax.Hub.Config({
   </li>
   <li class="nav-item" data-depth="2">
     <a class="nav-link" href="PPChapter1_AMD_CUDA.html">AMD CUDA Architecture</a>
-  </li>
-  <li class="nav-item" data-depth="2">
-    <a class="nav-link" href="PPChapter1_QPU.html">QPU Architecture</a>
   </li>
 </ul>
   </li>
@@ -233,72 +239,15 @@ MathJax.Hub.Config({
     <a class="nav-link" href="../kokkos/basic-concepts/index.html">Basic Concepts</a>
 <ul class="nav-list">
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../kokkos/basic-concepts/views.html">Views</a>
-  </li>
-  <li class="nav-item" data-depth="3">
     <a class="nav-link" href="../kokkos/basic-concepts/execution-spaces.html">Execution Spaces</a>
   </li>
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="../kokkos/basic-concepts/memory-spaces.html">Memory Spaces</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="../kokkos/basic-concepts/mirrors.html">Mirrors</a>
-<ul class="nav-list">
-  <li class="nav-item" data-depth="4">
-    <a class="nav-link" href="../kokkos/basic-concepts/mirrors_sol_code.html">Solution from Kokkos tutorial</a>
+    <a class="nav-link" href="../kokkos/basic-concepts/views.html">Views</a>
   </li>
 </ul>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../kokkos/basic-concepts/memory-access-patterns.html">Memory Access Patterns</a>
-  </li>
-</ul>
-  </li>
-  <li class="nav-item" data-depth="2">
-    <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="../kokkos/advanced-concepts/index.html">Advanced Concepts</a>
-<ul class="nav-list">
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../kokkos/advanced-concepts/advanced-reductions.html">Advanced Reductions</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../kokkos/advanced-concepts/hierarchical-parallelism.html">Hierarchical Parallelism</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../kokkos/advanced-concepts/mpi.html">MPI</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../kokkos/advanced-concepts/pgas.html">PGAS</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../kokkos/advanced-concepts/mpi-vs-pgas.html">MPI vs PGAS</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../kokkos/advanced-concepts/multidimensional-loops-and-data-structure.html">Multidimensional Loops and Data Structure</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../kokkos/advanced-concepts/single-instruction-mutliple-data.html">Single Instruction Multiple Data</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../kokkos/advanced-concepts/asynchronicity-and-streams.html">Asynchronicity and Stream</a>
-  </li>
-</ul>
-  </li>
-  <li class="nav-item" data-depth="2">
-    <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="../kokkos/diagnostic-tools-algebraic-strategies/index.html">Diagnostic Tools Algebraic Strategies</a>
-<ul class="nav-list">
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../kokkos/diagnostic-tools-algebraic-strategies/kernels-math-library.html">Kernels Math library</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../kokkos/diagnostic-tools-algebraic-strategies/tools-profiling-tuning-debugging.html">Tools Profing Tuning Debugging</a>
-  </li>
-</ul>
-  </li>
-  <li class="nav-item" data-depth="2">
-    <a class="nav-link" href="../kokkos/gaya.html">Compile on Gaya</a>
   </li>
 </ul>
   </li>
@@ -313,9 +262,6 @@ MathJax.Hub.Config({
     <span class="version"></span>
   </div>
   <ul class="components">
-      <li class="component">
-        <a class="title" href="../../feelpp-antora-ui/index.html">Antora Feel++ UI</a>
-      </li>
       <li class="component is-current">
         <a class="title" href="../index.html">Main</a>
       </li>
@@ -337,7 +283,7 @@ MathJax.Hub.Config({
 </nav>
 
   
-    <div class="edit-this-page"><a href="https://github.com/feelpp/course-parallel-programming/edit/feature/kokkos/docs/modules/ROOT/pages/architectures/PPChapter1_DPU.adoc">Edit this Page</a></div>
+    <div class="edit-this-page"><a href="https://github.com/feelpp/course-parallel-programming/edit/master/docs/modules/ROOT/pages/architectures/PPChapter1_DPU.adoc">Edit this Page</a></div>
   
   <div class="page-downloads">
   <span class="label">Download as</span>
@@ -366,7 +312,7 @@ MathJax.Hub.Config({
 </div>
 </div>
 <div class="paragraph text-justify">
-<p><strong>Data Processing Units (DPUs)</strong> are specialized hardware components designed to optimize data-centric workloads in modern computing environments, particularly in data centers. They have emerged as a crucial element alongside Central Processing Units (CPUs) and Graphics Processing Units (GPUs), forming a triad of processing units that address different computational needs.</p>
+<p>Data Processing Units (DPUs) are specialized hardware components designed to optimize data-centric workloads in modern computing environments, particularly in data centers. They have emerged as a crucial element alongside Central Processing Units (CPUs) and Graphics Processing Units (GPUs), forming a triad of processing units that address different computational needs.</p>
 </div>
 <div class="paragraph text-justify">
 <p>Specialists in moving data in data centers, DPUs, or data processing units, are a new class of programmable processor and will join CPUs and GPUs as one of the three pillars of computing.</p>
@@ -416,7 +362,7 @@ MathJax.Hub.Config({
 </ul>
 </div>
 <div class="paragraph">
-<p>The primary role of a DPU is to offload and accelerate tasks traditionally managed by CPUs, thereby improving overall data throughput and freeing the CPU to focus on more complex computations. This capability is particularly beneficial in environments dealing with large volumes of data, such as cloud computing, artificial intelligence, and big data analytics [1][3][4].</p>
+<p>The primary role of a DPU is to offload and accelerate tasks traditionally managed by CPUs, thereby improving overall data throughput and freeing the CPU to focus on more complex computations. This capability is particularly beneficial in environments dealing with large volumes of data, such as cloud computing, artificial intelligence, and big data analytics[1][3][4].</p>
 </div>
 </div>
 </div>
@@ -424,7 +370,7 @@ MathJax.Hub.Config({
 <h2 id="_evolution_and_importance"><a class="anchor" href="#_evolution_and_importance"></a>2. Evolution and Importance</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>DPUs evolved from earlier technologies like network interface cards (NICs) and smart NICs, which were designed to offload specific tasks from the CPU. As data processing demands grew, especially with the rise of AI and complex workloads, the need for dedicated processors that could efficiently manage data movement and processing became apparent. DPUs are now seen as essential for enhancing the performance and efficiency of data centers by handling tasks such as data transfer, security, and analytics, which allows CPUs to concentrate on core application cycles [2][4][5].</p>
+<p>DPUs evolved from earlier technologies like network interface cards (NICs) and smart NICs, which were designed to offload specific tasks from the CPU. As data processing demands grew, especially with the rise of AI and complex workloads, the need for dedicated processors that could efficiently manage data movement and processing became apparent. DPUs are now seen as essential for enhancing the performance and efficiency of data centers by handling tasks such as data transfer, security, and analytics, which allows CPUs to concentrate on core application cycles[2][4][5].</p>
 </div>
 </div>
 </div>
@@ -434,16 +380,16 @@ MathJax.Hub.Config({
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p><strong>Increased Efficiency</strong>: DPUs significantly improve performance metrics, such as performance per watt and performance per dollar, by optimizing data handling tasks [3].</p>
+<p><strong>Increased Efficiency</strong>: DPUs significantly improve performance metrics, such as performance per watt and performance per dollar, by optimizing data handling tasks[3].</p>
 </li>
 <li>
-<p><strong>Cost Reduction</strong>: By offloading work from CPUs, DPUs can lower the total cost of ownership (TCO) for data centers, making them more economically viable for cloud service providers and enterprises [3].</p>
+<p><strong>Cost Reduction</strong>: By offloading work from CPUs, DPUs can lower the total cost of ownership (TCO) for data centers, making them more economically viable for cloud service providers and enterprises[3].</p>
 </li>
 <li>
-<p><strong>Enhanced Scalability</strong>: DPUs support composable infrastructure architectures, allowing for more flexible and scalable data center designs [4].</p>
+<p><strong>Enhanced Scalability</strong>: DPUs support composable infrastructure architectures, allowing for more flexible and scalable data center designs[4].</p>
 </li>
 <li>
-<p><strong>Specialized Processing</strong>: They are tailored for specific data-related functions, such as encryption, data reduction, and network offloading, which enhances their effectiveness compared to general-purpose CPUs [1][3].</p>
+<p><strong>Specialized Processing</strong>: They are tailored for specific data-related functions, such as encryption, data reduction, and network offloading, which enhances their effectiveness compared to general-purpose CPUs[1][3].</p>
 </li>
 </ol>
 </div>
@@ -457,10 +403,10 @@ MathJax.Hub.Config({
 <div class="ulist">
 <ul>
 <li>
-<p><strong>DPU</strong>: Primarily designed to handle data-centric workloads, DPUs excel in tasks such as data transfer, security, and network management. They integrate multiple functions, including high-performance networking and programmable accelerators, allowing them to offload tasks from CPUs and GPUs effectively. This specialization enables DPUs to manage data movement and processing more efficiently than general-purpose CPUs or even GPUs in certain contexts [8][11].</p>
+<p><strong>DPU</strong>: Primarily designed to handle data-centric workloads, DPUs excel in tasks such as data transfer, security, and network management. They integrate multiple functions, including high-performance networking and programmable accelerators, allowing them to offload tasks from CPUs and GPUs effectively. This specialization enables DPUs to manage data movement and processing more efficiently than general-purpose CPUs or even GPUs in certain contexts[8][11].</p>
 </li>
 <li>
-<p><strong>GPU</strong>: GPUs are optimized for parallel processing and are particularly effective at handling tasks that require massive parallel computations, such as graphics rendering and machine learning. However, they are not inherently designed for data management tasks, which can limit their efficiency in data-centric environments where data movement and processing are critical [9][11].</p>
+<p><strong>GPU</strong>: GPUs are optimized for parallel processing and are particularly effective at handling tasks that require massive parallel computations, such as graphics rendering and machine learning. However, they are not inherently designed for data management tasks, which can limit their efficiency in data-centric environments where data movement and processing are critical[9][11].</p>
 </li>
 </ul>
 </div>
@@ -470,10 +416,10 @@ MathJax.Hub.Config({
 <div class="ulist">
 <ul>
 <li>
-<p><strong>DPU Architecture</strong>: DPUs typically feature a multi-core CPU architecture combined with hardware accelerators tailored for specific data processing tasks. This design allows them to perform operations like packet processing and encryption at high speeds, often achieving data transfer rates of 100-200 Gbps [8][10].</p>
+<p><strong>DPU Architecture</strong>: DPUs typically feature a multi-core CPU architecture combined with hardware accelerators tailored for specific data processing tasks. This design allows them to perform operations like packet processing and encryption at high speeds, often achieving data transfer rates of 100-200 Gbps[8][10].</p>
 </li>
 <li>
-<p><strong>GPU Architecture</strong>: GPUs consist of thousands of cores optimized for parallel execution, making them powerful for tasks that can be parallelized. However, their architecture is less flexible for general data processing tasks compared to DPUs, which are designed specifically for such workloads [9][11].</p>
+<p><strong>GPU Architecture</strong>: GPUs consist of thousands of cores optimized for parallel execution, making them powerful for tasks that can be parallelized. However, their architecture is less flexible for general data processing tasks compared to DPUs, which are designed specifically for such workloads[9][11].</p>
 </li>
 </ul>
 </div>
@@ -483,10 +429,10 @@ MathJax.Hub.Config({
 <div class="ulist">
 <ul>
 <li>
-<p><strong>DPU Efficiency</strong>: DPUs are engineered to be energy-efficient by offloading tasks from CPUs and GPUs, which reduces overall power consumption in data centers. They can handle multiple workloads simultaneously while maintaining low energy usage, making them a cost-effective solution for managing data-intensive applications [9][10].</p>
+<p><strong>DPU Efficiency</strong>: DPUs are engineered to be energy-efficient by offloading tasks from CPUs and GPUs, which reduces overall power consumption in data centers. They can handle multiple workloads simultaneously while maintaining low energy usage, making them a cost-effective solution for managing data-intensive applications[9][10].</p>
 </li>
 <li>
-<p><strong>GPU Power Consumption</strong>: While GPUs are powerful, they tend to consume more power, especially when executing complex computations. Their design is focused on maximizing throughput for parallel tasks, which can lead to higher energy costs in data centers [9][11].</p>
+<p><strong>GPU Power Consumption</strong>: While GPUs are powerful, they tend to consume more power, especially when executing complex computations. Their design is focused on maximizing throughput for parallel tasks, which can lead to higher energy costs in data centers[9][11].</p>
 </li>
 </ul>
 </div>
@@ -494,7 +440,7 @@ MathJax.Hub.Config({
 <div class="sect2">
 <h3 id="_overall_impact_on_data_center_performance"><a class="anchor" href="#_overall_impact_on_data_center_performance"></a>4.4. <strong>Overall Impact on Data Center Performance</strong></h3>
 <div class="paragraph">
-<p>DPUs enhance data center performance by optimizing data flow and reducing latency in data processing. They effectively manage workloads that would otherwise burden CPUs and GPUs, leading to improved overall efficiency in data handling and processing tasks. In contrast, while GPUs excel in specific computational tasks, they do not manage data as effectively as DPUs, particularly in scenarios requiring extensive data movement and management [8][9][10].</p>
+<p>DPUs enhance data center performance by optimizing data flow and reducing latency in data processing. They effectively manage workloads that would otherwise burden CPUs and GPUs, leading to improved overall efficiency in data handling and processing tasks. In contrast, while GPUs excel in specific computational tasks, they do not manage data as effectively as DPUs, particularly in scenarios requiring extensive data movement and management[8][9][10].</p>
 </div>
 <div class="paragraph">
 <p>Other points, DPUs and GPUs (Graphics Processing Units) can work together to enhance data center performance. Their collaboration leverages the strengths of each processing unit, optimizing the overall efficiency and capability of data centers.</p>
@@ -596,14 +542,13 @@ MathJax.Hub.Config({
                 <img src="../../_/img/cemosis-logo.svg" alt="Cemosis logo" height="50">
             </a>
         </div>
-        <span style="font-size: 0.8rem; color: #9e9e9e">© 2025 <a href="https://www.cemosis.fr" style="text-decoration: underline;">Cemosis</a>, Université de Strasbourg</span>
+        <span style="font-size: 0.8rem; color: #9e9e9e">© 2026 <a href="https://www.cemosis.fr" style="text-decoration: underline;">Cemosis</a>, Université de Strasbourg</span>
     </div>
 </footer>
-<script id="site-script" src="../../_/js/site.js" data-ui-root-path="../../_"></script>
+<script id="site-script" data-search="pagefind" src="../../_/js/site.js" data-site-url="https://feelpp.github.io/course-parallel-programming" data-site-root-path="../.." data-ui-root-path="../../_"></script>
 
 
-<script async src="../../_/js/vendor/fontawesome-icon-defs.js"></script>
-<script async src="../../_/js/vendor/fontawesome.js"></script>
+<!-- Font Awesome JS removed to use webfont icons only -->
 <script async src="../../_/js/vendor/highlight.js"></script>
 
 

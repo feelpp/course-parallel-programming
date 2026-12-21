@@ -3,15 +3,21 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Basic concepts :: Parallel Programming</title>
-    <link rel="canonical" href="https://feelpp.github.io/parallel-programming/parallel-programming/kokkos/basic-concepts/index.html">
-    <meta name="generator" content="Antora 3.1.10">
-    <link rel="stylesheet" href="../../../_/css/site.css">
+    <title>Untitled :: Parallel Programming</title>
+    <link rel="canonical" href="https://feelpp.github.io/course-parallel-programming/parallel-programming/kokkos/basic-concepts/index.html">
+    <meta name="generator" content="Antora 3.2.3">
+<link rel="stylesheet" href="../../../_/css/site.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  @media screen and (min-width: 1024px) {
+    .navbar-template-project .search-results.pagefind-results {
+      right: 0;
+      left: auto;
+    }
+  }
+</style>
 <link rel="icon" href="../../../_/img/favicon.ico" type="image/x-icon">
 <script>!function(l,p){if(l.protocol!==p&&l.host=="docs.antora.org"){l.protocol=p}else if(/\.gitlab\.io$/.test(l.host)){l.replace(p+"//docs.antora.org"+l.pathname.substr(l.pathname.indexOf("/",1))+l.search+l.hash)}}(location,"https:")</script>
-
-<script src="../../../_/js/vendor/tabs-block-extension.js"></script>
-<script src="../../../_/js/vendor/tabs-block-behavior.js"></script>
 
 
 
@@ -99,9 +105,9 @@ MathJax.Hub.Config({
     <nav class="navbar navbar-expand-sm bg-dark navbar-dark navbar-template-project" style="border-top: 4px solid #9E9E9E">
         <div class="navbar-brand">
             <div class="navbar-item feelpp-logo">
-                <a href="https://feelpp.github.io/parallel-programming">Parallel Programming</a>
+                <a href="../../../">Parallel Programming</a>
             </div>
-            <button class="navbar-burger" data-target="topbar-nav">
+            <button class="navbar-burger" data-target="topbar-nav" aria-label="Menu" aria-controls="topbar-nav">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -110,11 +116,14 @@ MathJax.Hub.Config({
 
         <div id="topbar-nav" class="navbar-menu">
             <div class="navbar-end">
-                <div class="navbar-item">
-                    <a href="https://docs.feelpp.org/">Documentation Reference</a>
+                <div class="navbar-item search hide-for-print">
+                    <form class="search" role="search">
+                        <input type="text" class="query" id="search-query" autocomplete="off"
+                            placeholder="Search…" aria-label="Search this course">
+                    </form>
                 </div>
                 <div class="navbar-item has-dropdown is-hoverable download-item">
-                    <div class="navbar-item"><a href="https://docs.feelpp.org/user/latest/install/index.html" class="download-btn">Get Feel++</a></div>
+                    <div class="navbar-item"><a href="https://docs.feelpp.org/user/latest/install/index.html" class="download-btn">Get Feel++</a></div></div>
                 </div>
                 <div class="navbar-item">
                     <a class="navbar-brand"  href="https://www.cemosis.fr">
@@ -169,9 +178,6 @@ MathJax.Hub.Config({
   </li>
   <li class="nav-item" data-depth="2">
     <a class="nav-link" href="../../architectures/PPChapter1_AMD_CUDA.html">AMD CUDA Architecture</a>
-  </li>
-  <li class="nav-item" data-depth="2">
-    <a class="nav-link" href="../../architectures/PPChapter1_QPU.html">QPU Architecture</a>
   </li>
 </ul>
   </li>
@@ -233,72 +239,15 @@ MathJax.Hub.Config({
     <a class="nav-link" href="index.html">Basic Concepts</a>
 <ul class="nav-list">
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="views.html">Views</a>
-  </li>
-  <li class="nav-item" data-depth="3">
     <a class="nav-link" href="execution-spaces.html">Execution Spaces</a>
   </li>
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="memory-spaces.html">Memory Spaces</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="mirrors.html">Mirrors</a>
-<ul class="nav-list">
-  <li class="nav-item" data-depth="4">
-    <a class="nav-link" href="mirrors_sol_code.html">Solution from Kokkos tutorial</a>
+    <a class="nav-link" href="views.html">Views</a>
   </li>
 </ul>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="memory-access-patterns.html">Memory Access Patterns</a>
-  </li>
-</ul>
-  </li>
-  <li class="nav-item" data-depth="2">
-    <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="../advanced-concepts/index.html">Advanced Concepts</a>
-<ul class="nav-list">
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../advanced-concepts/advanced-reductions.html">Advanced Reductions</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../advanced-concepts/hierarchical-parallelism.html">Hierarchical Parallelism</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../advanced-concepts/mpi.html">MPI</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../advanced-concepts/pgas.html">PGAS</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../advanced-concepts/mpi-vs-pgas.html">MPI vs PGAS</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../advanced-concepts/multidimensional-loops-and-data-structure.html">Multidimensional Loops and Data Structure</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../advanced-concepts/single-instruction-mutliple-data.html">Single Instruction Multiple Data</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../advanced-concepts/asynchronicity-and-streams.html">Asynchronicity and Stream</a>
-  </li>
-</ul>
-  </li>
-  <li class="nav-item" data-depth="2">
-    <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="../diagnostic-tools-algebraic-strategies/index.html">Diagnostic Tools Algebraic Strategies</a>
-<ul class="nav-list">
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../diagnostic-tools-algebraic-strategies/kernels-math-library.html">Kernels Math library</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="../diagnostic-tools-algebraic-strategies/tools-profiling-tuning-debugging.html">Tools Profing Tuning Debugging</a>
-  </li>
-</ul>
-  </li>
-  <li class="nav-item" data-depth="2">
-    <a class="nav-link" href="../gaya.html">Compile on Gaya</a>
   </li>
 </ul>
   </li>
@@ -313,9 +262,6 @@ MathJax.Hub.Config({
     <span class="version"></span>
   </div>
   <ul class="components">
-      <li class="component">
-        <a class="title" href="../../../feelpp-antora-ui/index.html">Antora Feel++ UI</a>
-      </li>
       <li class="component is-current">
         <a class="title" href="../../index.html">Main</a>
       </li>
@@ -337,7 +283,7 @@ MathJax.Hub.Config({
 </nav>
 
   
-    <div class="edit-this-page"><a href="https://github.com/feelpp/course-parallel-programming/edit/feature/kokkos/docs/modules/kokkos/pages/basic-concepts/index.adoc">Edit this Page</a></div>
+    <div class="edit-this-page"><a href="https://github.com/feelpp/course-parallel-programming/edit/master/docs/modules/kokkos/pages/basic-concepts/index.adoc">Edit this Page</a></div>
   
   <div class="page-downloads">
   <span class="label">Download as</span>
@@ -357,56 +303,7 @@ MathJax.Hub.Config({
   <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">Basic concepts</h1>
-<div id="preamble">
-<div class="sectionbody">
-<div class="paragraph">
-<p>The content of this part has ben  constructed from the slides from the <a href="https://indico.math.cnrs.fr/event/12037/">Kokkos training days</a> held in 2024.</p>
-</div>
-</div>
-</div>
-<div class="sect1">
-<h2 id="_other_ressources"><a class="anchor" href="#_other_ressources"></a>1. Other ressources</h2>
-<div class="sectionbody">
-<div class="ulist">
-<ul>
-<li>
-<p>Organization Kokkos on GitHub: <a href="https://github.com/kokkos">github.com/kokkos</a>,</p>
-</li>
-<li>
-<p>Slides, recording and Q&amp;A for the Lectures: <a href="https://github.com/kokkos/kokkos-tutorials/wiki/Kokkos-Lecture-Series">github.com/kokkos/kokkos-tutorials/wiki</a>,</p>
-</li>
-<li>
-<p>Kokkos Core Wiki, with API documentation: <a href="https://kokkos.github.io/kokkos-core-wiki">kokkos.github.io/kokkos-core-wiki</a>,</p>
-</li>
-<li>
-<p>Slack channel for Kokkos: <a href="https://kokkos.slack.com">kokkosteam.slack.com</a>.</p>
-</li>
-</ul>
-</div>
-</div>
-</div>
-<div class="sect1">
-<h2 id="_contents"><a class="anchor" href="#_contents"></a>2. Contents</h2>
-<div class="sectionbody">
-<div class="ulist">
-<ul>
-<li>
-<p><a href="views.html" class="xref page">Views</a></p>
-</li>
-<li>
-<p><a href="execution-spaces.html" class="xref page">Execution Spaces</a></p>
-</li>
-<li>
-<p><a href="memory-spaces.html" class="xref page">Memory Spaces</a></p>
-</li>
-<li>
-<p><a href="memory-access-patterns.html" class="xref page">Memory Access Patterns</a></p>
-</li>
-</ul>
-</div>
-</div>
-</div>
+
 </article>
   </div>
 </main>
@@ -418,14 +315,13 @@ MathJax.Hub.Config({
                 <img src="../../../_/img/cemosis-logo.svg" alt="Cemosis logo" height="50">
             </a>
         </div>
-        <span style="font-size: 0.8rem; color: #9e9e9e">© 2025 <a href="https://www.cemosis.fr" style="text-decoration: underline;">Cemosis</a>, Université de Strasbourg</span>
+        <span style="font-size: 0.8rem; color: #9e9e9e">© 2026 <a href="https://www.cemosis.fr" style="text-decoration: underline;">Cemosis</a>, Université de Strasbourg</span>
     </div>
 </footer>
-<script id="site-script" src="../../../_/js/site.js" data-ui-root-path="../../../_"></script>
+<script id="site-script" data-search="pagefind" src="../../../_/js/site.js" data-site-url="https://feelpp.github.io/course-parallel-programming" data-site-root-path="../../.." data-ui-root-path="../../../_"></script>
 
 
-<script async src="../../../_/js/vendor/fontawesome-icon-defs.js"></script>
-<script async src="../../../_/js/vendor/fontawesome.js"></script>
+<!-- Font Awesome JS removed to use webfont icons only -->
 <script async src="../../../_/js/vendor/highlight.js"></script>
 
 

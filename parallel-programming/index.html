@@ -3,15 +3,21 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Untitled :: Parallel Programming</title>
-    <link rel="canonical" href="https://feelpp.github.io/parallel-programming/parallel-programming/index.html">
-    <meta name="generator" content="Antora 3.1.10">
-    <link rel="stylesheet" href="../_/css/site.css">
+    <title>Introduction to parallel programming :: Parallel Programming</title>
+    <link rel="canonical" href="https://feelpp.github.io/course-parallel-programming/parallel-programming/index.html">
+    <meta name="generator" content="Antora 3.2.3">
+<link rel="stylesheet" href="../_/css/site.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  @media screen and (min-width: 1024px) {
+    .navbar-template-project .search-results.pagefind-results {
+      right: 0;
+      left: auto;
+    }
+  }
+</style>
 <link rel="icon" href="../_/img/favicon.ico" type="image/x-icon">
 <script>!function(l,p){if(l.protocol!==p&&l.host=="docs.antora.org"){l.protocol=p}else if(/\.gitlab\.io$/.test(l.host)){l.replace(p+"//docs.antora.org"+l.pathname.substr(l.pathname.indexOf("/",1))+l.search+l.hash)}}(location,"https:")</script>
-
-<script src="../_/js/vendor/tabs-block-extension.js"></script>
-<script src="../_/js/vendor/tabs-block-behavior.js"></script>
 
 
 
@@ -99,9 +105,9 @@ MathJax.Hub.Config({
     <nav class="navbar navbar-expand-sm bg-dark navbar-dark navbar-template-project" style="border-top: 4px solid #9E9E9E">
         <div class="navbar-brand">
             <div class="navbar-item feelpp-logo">
-                <a href="https://feelpp.github.io/parallel-programming">Parallel Programming</a>
+                <a href="../">Parallel Programming</a>
             </div>
-            <button class="navbar-burger" data-target="topbar-nav">
+            <button class="navbar-burger" data-target="topbar-nav" aria-label="Menu" aria-controls="topbar-nav">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -110,11 +116,14 @@ MathJax.Hub.Config({
 
         <div id="topbar-nav" class="navbar-menu">
             <div class="navbar-end">
-                <div class="navbar-item">
-                    <a href="https://docs.feelpp.org/">Documentation Reference</a>
+                <div class="navbar-item search hide-for-print">
+                    <form class="search" role="search">
+                        <input type="text" class="query" id="search-query" autocomplete="off"
+                            placeholder="Search…" aria-label="Search this course">
+                    </form>
                 </div>
                 <div class="navbar-item has-dropdown is-hoverable download-item">
-                    <div class="navbar-item"><a href="https://docs.feelpp.org/user/latest/install/index.html" class="download-btn">Get Feel++</a></div>
+                    <div class="navbar-item"><a href="https://docs.feelpp.org/user/latest/install/index.html" class="download-btn">Get Feel++</a></div></div>
                 </div>
                 <div class="navbar-item">
                     <a class="navbar-brand"  href="https://www.cemosis.fr">
@@ -169,9 +178,6 @@ MathJax.Hub.Config({
   </li>
   <li class="nav-item" data-depth="2">
     <a class="nav-link" href="architectures/PPChapter1_AMD_CUDA.html">AMD CUDA Architecture</a>
-  </li>
-  <li class="nav-item" data-depth="2">
-    <a class="nav-link" href="architectures/PPChapter1_QPU.html">QPU Architecture</a>
   </li>
 </ul>
   </li>
@@ -233,72 +239,15 @@ MathJax.Hub.Config({
     <a class="nav-link" href="kokkos/basic-concepts/index.html">Basic Concepts</a>
 <ul class="nav-list">
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="kokkos/basic-concepts/views.html">Views</a>
-  </li>
-  <li class="nav-item" data-depth="3">
     <a class="nav-link" href="kokkos/basic-concepts/execution-spaces.html">Execution Spaces</a>
   </li>
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="kokkos/basic-concepts/memory-spaces.html">Memory Spaces</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="kokkos/basic-concepts/mirrors.html">Mirrors</a>
-<ul class="nav-list">
-  <li class="nav-item" data-depth="4">
-    <a class="nav-link" href="kokkos/basic-concepts/mirrors_sol_code.html">Solution from Kokkos tutorial</a>
+    <a class="nav-link" href="kokkos/basic-concepts/views.html">Views</a>
   </li>
 </ul>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="kokkos/basic-concepts/memory-access-patterns.html">Memory Access Patterns</a>
-  </li>
-</ul>
-  </li>
-  <li class="nav-item" data-depth="2">
-    <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="kokkos/advanced-concepts/index.html">Advanced Concepts</a>
-<ul class="nav-list">
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="kokkos/advanced-concepts/advanced-reductions.html">Advanced Reductions</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="kokkos/advanced-concepts/hierarchical-parallelism.html">Hierarchical Parallelism</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="kokkos/advanced-concepts/mpi.html">MPI</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="kokkos/advanced-concepts/pgas.html">PGAS</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="kokkos/advanced-concepts/mpi-vs-pgas.html">MPI vs PGAS</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="kokkos/advanced-concepts/multidimensional-loops-and-data-structure.html">Multidimensional Loops and Data Structure</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="kokkos/advanced-concepts/single-instruction-mutliple-data.html">Single Instruction Multiple Data</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="kokkos/advanced-concepts/asynchronicity-and-streams.html">Asynchronicity and Stream</a>
-  </li>
-</ul>
-  </li>
-  <li class="nav-item" data-depth="2">
-    <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="kokkos/diagnostic-tools-algebraic-strategies/index.html">Diagnostic Tools Algebraic Strategies</a>
-<ul class="nav-list">
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="kokkos/diagnostic-tools-algebraic-strategies/kernels-math-library.html">Kernels Math library</a>
-  </li>
-  <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="kokkos/diagnostic-tools-algebraic-strategies/tools-profiling-tuning-debugging.html">Tools Profing Tuning Debugging</a>
-  </li>
-</ul>
-  </li>
-  <li class="nav-item" data-depth="2">
-    <a class="nav-link" href="kokkos/gaya.html">Compile on Gaya</a>
   </li>
 </ul>
   </li>
@@ -313,9 +262,6 @@ MathJax.Hub.Config({
     <span class="version"></span>
   </div>
   <ul class="components">
-      <li class="component">
-        <a class="title" href="../feelpp-antora-ui/index.html">Antora Feel++ UI</a>
-      </li>
       <li class="component is-current">
         <a class="title" href="index.html">Main</a>
       </li>
@@ -336,7 +282,7 @@ MathJax.Hub.Config({
 </nav>
 
   
-    <div class="edit-this-page"><a href="https://github.com/feelpp/course-parallel-programming/edit/feature/kokkos/docs/modules/ROOT/pages/index.adoc">Edit this Page</a></div>
+    <div class="edit-this-page"><a href="https://github.com/feelpp/course-parallel-programming/edit/master/docs/modules/ROOT/pages/index.adoc">Edit this Page</a></div>
   
   <div class="page-downloads">
   <span class="label">Download as</span>
@@ -356,165 +302,365 @@ MathJax.Hub.Config({
   <div class="toc-menu"></div>
 </aside>
 <article class="doc">
+<h1 class="page">Introduction to parallel programming</h1>
 <div class="imageblock">
 <div class="content">
-<a class="image" href="#fragment_000_000"><img src="_images/Begin001.jpg" alt="Begin001"></a>
+<img src="_images/Begin001.jpg" alt="Parallel programming">
 </div>
 </div>
 <div class="sidebarblock lead examp">
 <div class="content">
 <div class="title">INTRODUCTION</div>
-<div class="paragraph text-justify">
+<div class="paragraph">
 <p>In many applications today, software must make decisions quickly. And the best way to do so is parallel programming in C / C ++ and Multithreading (multithread programming). Parallel programming is a programming method which allows you to execute several calculations or processes simultaneously. It is used to improve the performance of applications by using multi-core architectures and distributed systems. Parallel programming consists in breaking down a problem into sub-problublicms which can be solved simultaneously by several calculation units. This reduces the overall execution time of a program by effectively using available hardware resources. Parallel machines offer a wonderful opportunity for applications of large calculation requirements. Effective use of these machines, however, requires an in -depth understanding of their operation.</p>
 </div>
 <div class="paragraph">
 <p>Let&#8217;s see more about what computing and programming parallel&#8230;&#8203;</p>
 </div>
 <div class="paragraph">
-<p><strong>1. What is Parallel Computing ?</strong></p>
-</div>
-<div class="paragraph text-justify">
-<p>In the field of computing, the evolution of technologies has led to significant advances in the way we approach complex problems. Among these advances, parallel computing stands out as a revolutionary approach, offering a powerful alternative to traditional serial computing. To fully understand this concept, it is essential to compare these two computing methods and explore their fundamental characteristics. So, let’s first look at serial computing and then dive into the fascinating world of parallel computing</p>
-</div>
-<div class="paragraph text-justify">
-<p><strong>Serial Computing</strong> : Traditionally, software has been developed with a focus on serial computation. In this conventional framework, a problem is decomposed into a discrete series of instructions that are executed sequentially, one after the other, on a single processor. This approach inherently limits the system&#8217;s efficiency, as only one instruction can be processed at any given moment.</p>
-</div>
-<div class="paragraph text-justify">
-<p><strong>Parallel Computing</strong> : In contrast, parallel computing represents a significant advancement in computational methodology. At its core, parallel computing involves the simultaneous utilization of multiple computational resources to address complex problems. In this paradigm, a problem is divided into discrete components that can be solved concurrently. Each component is further segmented into a series of instructions, which are executed simultaneously across different processors. This necessitates the implementation of an overarching control and coordination mechanism to ensure the effective integration of results.</p>
+<p><strong>What is Parallel Computing?</strong></p>
 </div>
 <div class="paragraph">
-<p><strong>2. Overview of the different hardware architectures</strong></p>
-</div>
-<div class="paragraph text-justify">
-<p>In modern computing, various hardware architectures have been developed to address specific computational needs. Each architecture is uniquely designed to optimize performance for particular tasks, ranging from general-purpose processing to specialized operations in graphics, machine learning, and natural language processing. This section explores the key architectures—CPU, GPU, GPGPU, TPU, NPU, and LPU—highlighting their distinct roles and applications in the evolving landscape of technology.</p>
+<p><strong>Serial Computing</strong></p>
 </div>
 <div class="paragraph">
-<p><strong>2. 1 CPU, GPU, GPGPU Architecture</strong></p>
-</div>
-<div class="ulist text-justify">
-<ul>
-<li>
-<p><strong>CPU</strong>, <strong>GPU</strong>, and <strong>GPGPU</strong> architectures are all types of computer processing architectures, but they differ in their design and operation.</p>
-</li>
-</ul>
-</div>
-<div class="ulist text-justify">
-<ul>
-<li>
-<p><strong>CPU</strong>: A central processor (CPU) is a processing unit that is designed to perform various computing tasks including data processing, mathematical and logical calculations, communication between different components of a computer system, etc. Modern CPUs usually have multiple cores to process multiple tasks simultaneously.</p>
-</li>
-</ul>
-</div>
-<div class="ulist text-justify">
-<ul>
-<li>
-<p><strong>GPU</strong>: A graphics processing unit (GPU) is an architecture designed to accelerate the processing of images and graphics. GPUs have thousands of cores that allow them to process millions of pixels simultaneously, making them an ideal choice for video games, 3D modeling, and other graphics-intensive applications.</p>
-</li>
-</ul>
-</div>
-<div class="ulist text-justify">
-<ul>
-<li>
-<p><strong>GPGPU</strong>: A General Processing Architecture (GPGPU) is a type of GPU that is designed to be used for purposes other than graphics processing. GPGPUs are used to perform computations of an intensive nature using the hundreds or thousands of cores available on the graphics card. They are particularly effective for parallel computing, machine learning, and other computationally intensive areas.</p>
-</li>
-</ul>
-</div>
-<div class="paragraph text-justify">
-<p>In conclusion, the main difference between the three architectures CPU, GPU and GPGPU lies in their design and operation. While CPUs are designed for general computer processing, GPUs are designed for specialized graphics processing, and GPGPUs are a modified version of GPUs intended to be used for specialized computer processing other than graphics processing.</p>
-</div>
-<div class="paragraph">
-<p><strong>2.2 TPU, NPU, LPU , DPU Architecture</strong></p>
-</div>
-<div class="ulist text-justify">
-<ul>
-<li>
-<p><strong>TPU</strong>: A Tensor Processing Unit (TPU) is a specialized hardware processor developed by Google to accelerate machine learning. Unlike traditional CPUs or GPUs, TPUs are specifically designed to handle tensor operations, which account for most of the computations in deep learning models. This makes them incredibly efficient at those tasks and provides an enormous speedup compared to CPUs and GPUs. In this article, we’ll explore what a TPU is, how it works, and why they are so beneficial for machine learning applications.</p>
-</li>
-</ul>
-</div>
-<div class="ulist text-justify">
-<ul>
-<li>
-<p><strong>NPU</strong>: A Neural Processing Unit (NPU), is a specialized hardware accelerator designed for executing artificial neural network tasks efficiently and with high throughput. NPUs deliver high performance while minimizing power consumption, making them suitable for mobile devices, edge computing, and other energy-sensitive applications. NPUs use the traditional von Neumann architecture, which separates the memory and the processing units. TPUs use the systolic array architecture, which integrates the memory and the processing units into a single chip. NPUs have a higher peak performance than TPUs, but they also have a higher latency and power consumption. TPUs have a lower peak performance than NPUs, but they also have a lower latency and power consumption.</p>
-</li>
-</ul>
-</div>
-<div class="ulist text-justify">
-<ul>
-<li>
-<p><strong>LPU</strong>: Language Processing Units (LPUs) are a relatively new addition, designed specifically for handling the complexities of natural language processing tasks. While CPUs, GPUs, and TPUs play significant roles in the broader field of AI, LPUs offer optimized performance for generative models that deal with text, such as GPT (Generative Pre-trained Transformer). They&#8217;re good at these tasks and might be more efficient than Graphics Processing Units (GPUs). GPUs are still great for things like graphics and AI.The true power of generative AI comes from the interplay and integration of these processing units. CPUs handle the overarching control and coordination, GPUs accelerate the bulk of computational workloads, TPUs offer specialized efficiency for deep learning, and LPUs bring a new level of performance to natural language processing. Together, they form the backbone of generative AI systems, enabling the rapid development and deployment of models that can create highly realistic and complex outputs.</p>
-</li>
-</ul>
-</div>
-<div class="ulist text-justify">
-<ul>
-<li>
-<p><strong>DPU</strong>: A Data Processing Unit (DPU) is a specialized processor designed to optimize data-centric workloads in modern computing environments. It combines a multi-core CPU, hardware accelerators, and high-speed networking capabilities into a single system-on-chip (SoC). DPUs are primarily used to offload networking, security, and storage functions from the main CPU, allowing it to focus on running operating systems and applications. This new class of programmable processors is becoming increasingly important in data centers and cloud computing, where they help improve overall system efficiency and performance. DPUs can handle tasks such as packet processing, encryption, and data compression, effectively becoming a third pillar of computing alongside CPUs and GPUs. As data-intensive applications continue to grow, DPUs are expected to play a crucial role in optimizing data movement and processing in large-scale computing environments.</p>
-</li>
-</ul>
-</div>
-<div class="ulist text-justify">
-<ul>
-<li>
-<p><strong>QPUs</strong>: Quantum processing units (QPUs) process information by using qubits instead of binary bits and are designed to perform complex quantum algorithms. QPUs are best used for certain kinds of highly complicated problems, and many of today’s promising quantum algorithms provide probabilistic solutions instead of precise answers.</p>
-</li>
-</ul>
-</div>
-<div class="paragraph">
-<p><strong>3. Why Use Parallel Computing ?</strong></p>
-</div>
-<div class="paragraph text-justify">
-<p>Parallel computing is essential for modeling complex real-world phenomena that involve multiple simultaneous events. It utilizes data and task parallelism through shared or distributed memory models. Key benefits include improved performance and scalability, allowing for faster execution times and efficient adaptation to more powerful systems. While parallel computing presents challenges in development and debugging, it remains crucial for solving complex computational problems across various scientific and technological domains. Its ability to handle intricate simulations and process large datasets makes it an indispensable tool in modern computing.</p>
-</div>
-<div class="paragraph">
-<p>Main Reasons for Employing Parallel Programming :</p>
-</div>
-<div class="olist arabic">
-<ol class="arabic">
-<li>
-<p><strong>Time and Cost Efficiency</strong>: Theoretically, allocating additional resources to a task can reduce its completion time, leading to potential cost savings. Furthermore, parallel computers can be constructed using inexpensive commodity components.</p>
-</li>
-<li>
-<p><strong>Solving Large or Complex Problems</strong>: Many problems are so vast or intricate that solving them with a serial program is impractical or impossible, particularly when accounting for limited computer memory.</p>
-</li>
-<li>
-<p><strong>Concurrency</strong>: A single computational resource is limited to executing one task at a time. In contrast, multiple compute resources can perform numerous tasks simultaneously. For example, collaborative networks provide a global platform for individuals from around the world to meet and work together virtually.</p>
-</li>
-<li>
-<p><strong>Utilizing Non-local Resources</strong>: Parallel computing allows for the use of computational resources across wide area networks or even the Internet when local resources are insufficient.</p>
-</li>
-<li>
-<p><strong>Maximizing Hardware Efficiency</strong>: Modern computers, including laptops, are inherently parallel in architecture with multiple processors and cores. Parallel software is specifically designed to exploit this architecture effectively. In many cases, traditional serial programs fail to utilize the full potential of modern computing power.</p>
-</li>
-</ol>
-</div>
-<div class="paragraph">
-<p><strong>4. Kokkos: A Modern Solution for Portable Parallel Programming</strong></p>
-</div>
-<div class="paragraph text-justify">
-<p>Parallel programming has become essential to fully exploit the capabilities of modern hardware architectures. These architectures include different types of specialized processors, each designed for specific tasks:</p>
+<p>Traditionally, software has been written for serial computation:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p><strong>CPU (Central Processing Unit)</strong> is the traditional general-purpose processor, capable of performing a wide variety of tasks but with a limited number of cores.</p>
+<p>A problem is broken into a discrete series of instructions</p>
 </li>
 <li>
-<p><strong>GPU (Graphics Processing Unit)</strong> is optimized for massive parallel processing, particularly efficient for graphics computations and certain types of algorithms.</p>
+<p>Instructions are executed sequentially one after another</p>
 </li>
 <li>
-<p><strong>TPU (Tensor Processing Unit)</strong> is designed specifically for machine learning and artificial intelligence operations.</p>
+<p>Executed on a single processor</p>
 </li>
 <li>
-<p><strong>NPU (Neural Processing Unit)</strong> is similar to the TPU, but usually integrated into mobile devices for local AI tasks.</p>
+<p>Only one instruction may execute at any moment in time</p>
 </li>
 </ul>
 </div>
-<div class="paragraph text-justify">
-<p>In this context of hardware diversity, <strong>Kokkos</strong> emerges as a powerful solution for portable parallel programming. <strong>Kokkos</strong> is a C++ library that allows developers to write high-performance parallel code that can run efficiently on various hardware architectures, including multi-core <strong>CPUs</strong> and <strong>GPUs</strong>. This library provides a hardware abstraction that allows expressing parallel algorithms in a way that is independent of the underlying architecture, while automatically optimizing performance for each specific platform. Kokkos thus greatly simplifies the process of developing portable and high-performance parallel applications, by allowing developers to focus on the algorithm rather than on the implementation details specific to each architecture. I therefore invite you to consult the Kokkos section after studying the basics of parallel programming.</p>
+<div class="imageblock">
+<div class="content">
+<a class="image" href="#fragment_000_001"><img src="_images/serialProblem.gif" alt="serialProblem" width="400" height="400"></a>
+</div>
 </div>
 <div class="paragraph">
-<p><strong>5. Who Is Using Parallel Computing?</strong></p>
+<p><strong>Parallel Computing</strong></p>
+</div>
+<div class="paragraph">
+<p>In the simplest sense, parallel computing is the simultaneous use of multiple compute resources to solve a computational problem:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>A problem is broken into discrete parts that can be solved concurrently</p>
+<div class="ulist">
+<ul>
+<li>
+<p>Each part is further broken down to a series of instructions</p>
+</li>
+<li>
+<p>Instructions from each part execute simultaneously on different processors</p>
+</li>
+<li>
+<p>An overall control/coordination mechanism is employed</p>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+<div class="imageblock">
+<div class="content">
+<a class="image" href="#fragment_000_002"><img src="_images/parallelProblem.gif" alt="parallelProblem" width="400" height="400"></a>
+</div>
+</div>
+<div class="paragraph">
+<p>For example</p>
+</div>
+<div class="imageblock">
+<div class="content">
+<a class="image" href="#fragment_000_003"><img src="_images/parallelProblem2.gif" alt="parallelProblem2" width="400" height="400"></a>
+</div>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>The computational problem should be able to:</p>
+<div class="ulist">
+<ul>
+<li>
+<p>Be broken apart into discrete pieces of work that can be solved simultaneously;</p>
+</li>
+<li>
+<p>Execute multiple program instructions at any moment in time;</p>
+</li>
+<li>
+<p>Be solved in less time with multiple compute resources than with a single compute resource.</p>
+</li>
+</ul>
+</div>
+</li>
+<li>
+<p>The compute resources are typically:</p>
+<div class="ulist">
+<ul>
+<li>
+<p>A single computer with multiple processors/cores</p>
+</li>
+<li>
+<p>An arbitrary number of such computers connected by a network</p>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p><strong>Parallel Computers</strong></p>
+</div>
+<div class="paragraph">
+<p><strong>Virtually all stand-alone computers today are parallel from a hardware perspective:
+<strong> Multiple functional units (L1 cache, L2 cache, branch, prefetch, decode, floating-point, graphics processing (GPU), integer, etc.)
+</strong> Multiple execution units/cores
+*</strong> Multiple hardware threads</p>
+</div>
+<div class="imageblock">
+<div class="content">
+<a class="image" href="#fragment_000_004"><img src="_images/bgqComputeChip.jpeg" alt="bgqComputeChip" width="400" height="400"></a>
+</div>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Networks connect multiple stand-alone computers (nodes) to make larger parallel computer clusters.</p>
+</li>
+</ul>
+</div>
+<div class="imageblock">
+<div class="content">
+<a class="image" href="#fragment_000_005"><img src="_images/nodesNetwork.gif" alt="nodesNetwork" width="400" height="400"></a>
+</div>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>For example, the schematic below shows a typical LLNL parallel computer cluster:</p>
+<div class="ulist">
+<ul>
+<li>
+<p>Each compute node is a multi-processor parallel computer in itself</p>
+</li>
+<li>
+<p>Multiple compute nodes are networked together with an Infiniband network</p>
+</li>
+<li>
+<p>Special purpose nodes, also multi-processor, are used for other purposes</p>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+<div class="imageblock">
+<div class="content">
+<a class="image" href="#fragment_000_006"><img src="_images/parallelComputer1.gif" alt="parallelComputer1" width="400" height="400"></a>
+</div>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>The majority of the world&#8217;s large parallel computers (supercomputers) are clusters of hardware produced by a handful of (mostly) well known vendors.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p><strong>CPU, GPU, GPGPU Architecture</strong></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>CPU, GPU, and GPGPU architectures are all types of computer processing architectures, but they differ in their design and operation.</p>
+</li>
+<li>
+<p>CPU: A central processor (CPU) is a processing unit that is designed to perform various computing tasks including data processing, mathematical and logical calculations, communication between different components of a computer system, etc. Modern CPUs usually have multiple cores to process multiple tasks simultaneously.</p>
+</li>
+<li>
+<p>GPU: A graphics processing unit (GPU) is an architecture designed to accelerate the processing of images and graphics. GPUs have thousands of cores that allow them to process millions of pixels simultaneously, making them an ideal choice for video games, 3D modeling, and other graphics-intensive applications.</p>
+</li>
+<li>
+<p>GPGPU: A General Processing Architecture (GPGPU) is a type of GPU that is designed to be used for purposes other than graphics processing. GPGPUs are used to perform computations of an intensive nature using the hundreds or thousands of cores available on the graphics card. They are particularly effective for parallel computing, machine learning, and other computationally intensive areas.</p>
+</li>
+<li>
+<p>In conclusion, the main difference between the three architectures CPU, GPU and GPGPU lies in their design and operation. While CPUs are designed for general computer processing, GPUs are designed for specialized graphics processing, and GPGPUs are a modified version of GPUs intended to be used for specialized computer processing other than graphics processing.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p><strong>TPU, NPU, LPU Architecture</strong></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>TPU: A Tensor Processing Unit (TPU) is a specialized hardware processor developed by Google to accelerate machine learning. Unlike traditional CPUs or GPUs, TPUs are specifically designed to handle tensor operations, which account for most of the computations in deep learning models. This makes them incredibly efficient at those tasks and provides an enormous speedup compared to CPUs and GPUs. In this article, we’ll explore what a TPU is, how it works, and why they are so beneficial for machine learning applications.</p>
+</li>
+<li>
+<p>NPU: A Neural Processing Unit (NPU), is a specialized hardware accelerator designed for executing artificial neural network tasks efficiently and with high throughput. NPUs deliver high performance while minimizing power consumption, making them suitable for mobile devices, edge computing, and other energy-sensitive applications. NPUs use the traditional von Neumann architecture, which separates the memory and the processing units. TPUs use the systolic array architecture, which integrates the memory and the processing units into a single chip. NPUs have a higher peak performance than TPUs, but they also have a higher latency and power consumption. TPUs have a lower peak performance than NPUs, but they also have a lower latency and power consumption.</p>
+</li>
+<li>
+<p>LPU: Language Processing Units (LPUs) are a relatively new addition, designed specifically for handling the complexities of natural language processing tasks. While CPUs, GPUs, and TPUs play significant roles in the broader field of AI, LPUs offer optimized performance for generative models that deal with text, such as GPT (Generative Pre-trained Transformer). They&#8217;re good at these tasks and might be more efficient than Graphics Processing Units (GPUs). GPUs are still great for things like graphics and AI.The true power of generative AI comes from the interplay and integration of these processing units. CPUs handle the overarching control and coordination, GPUs accelerate the bulk of computational workloads, TPUs offer specialized efficiency for deep learning, and LPUs bring a new level of performance to natural language processing. Together, they form the backbone of generative AI systems, enabling the rapid development and deployment of models that can create highly realistic and complex outputs.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p><strong>Why Use Parallel Computing?</strong></p>
+</div>
+<div class="paragraph">
+<p>The Real World Is Massively Complex</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>In the natural world, many complex, interrelated events are happening at the same time, yet within a temporal sequence.</p>
+</li>
+<li>
+<p>Compared to serial computing, parallel computing is much better suited for modeling, simulating and understanding complex, real world phenomena.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p><strong>Key points concerning parallel programming</strong></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Types of parallelism</p>
+<div class="ulist">
+<ul>
+<li>
+<p>Data parallelism: The same operations are carried out on different data sets, often used in the processing of large amounts of data.</p>
+</li>
+<li>
+<p>Task parallelism: different independent tasks are carried out in parallel. This is often used in applications where several processes can be executed simultaneously.</p>
+</li>
+</ul>
+</div>
+</li>
+<li>
+<p>Programming models: There are several models of parallel programming, each with its own characteristics and use cases:</p>
+<div class="ulist">
+<ul>
+<li>
+<p>Shared memory: Threads share the same memory, which facilitates communication between them. Libraries like OpenMP are often used in this context.</p>
+</li>
+<li>
+<p>Distributed memory: each calculation unit has its own memory, and communication is made by passing messages, as with MPI (Passing Interface message).</p>
+</li>
+</ul>
+</div>
+</li>
+<li>
+<p>Benefits</p>
+<div class="ulist">
+<ul>
+<li>
+<p>Improved performance: Using several cores or machines, programs can run much faster.</p>
+</li>
+<li>
+<p>Scalability: Applications can be designed to adapt to increasingly powerful systems by adding resources.</p>
+</li>
+</ul>
+</div>
+</li>
+<li>
+<p>Disadvantages</p>
+<div class="ulist">
+<ul>
+<li>
+<p>Complexity: Writing parallel programs can be more complex than writing sequential programs due to the need to manage synchronization and communication between threads or processes.</p>
+</li>
+<li>
+<p>Difficulties of debugging: errors in parallel programs, such as race conditions, can be difficult to detect and correct.</p>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p><strong>Main Reasons for Using Parallel Programming</strong></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Save time and or money</p>
+<div class="ulist">
+<ul>
+<li>
+<p>In theory, throwing more resources at a task will shorten its time to completion, with potential cost savings.</p>
+</li>
+<li>
+<p>Parallel computers can be built from cheap, commodity components</p>
+</li>
+</ul>
+</div>
+</li>
+<li>
+<p>Solver large/ More complex problems</p>
+<div class="ulist">
+<ul>
+<li>
+<p>Many problems are so large and/or complex that it is impractical or impossible to solve them using a serial program, especially given limited computer memory.</p>
+</li>
+</ul>
+</div>
+</li>
+<li>
+<p>Provide concurency</p>
+<div class="ulist">
+<ul>
+<li>
+<p>A single compute resource can only do one thing at a time. Multiple compute resources can do many things simultaneously.</p>
+</li>
+<li>
+<p>Example: Collaborative Networks provide a global venue where people from around the world can meet and conduct work "virtually."</p>
+</li>
+</ul>
+</div>
+</li>
+<li>
+<p>Take advantage of non-local resources</p>
+<div class="ulist">
+<ul>
+<li>
+<p>Using compute resources on a wide area network, or even the Internet when local compute resources are scarce or insufficient.</p>
+</li>
+</ul>
+</div>
+</li>
+<li>
+<p>Make better use of underlying parallel hardware</p>
+<div class="ulist">
+<ul>
+<li>
+<p>Modern computers, even laptops, are parallel in architecture with multiple processors/cores.</p>
+</li>
+<li>
+<p>Parallel software is specifically intended for parallel hardware with multiple cores, threads, etc.</p>
+</li>
+<li>
+<p>In most cases, serial programs run on modern computers "waste" potential computing power.</p>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p><strong>Who Is Using Parallel Computing?</strong></p>
 </div>
 <div class="ulist">
 <ul>
@@ -644,11 +790,6 @@ MathJax.Hub.Config({
 <p><a href="_attachments/OpenMP-API-Specification-5-2.pdf" class="xref attachment">OpenMP 5.0</a>,
 <a href="_attachments/OpenMP-Technical-Report%20-12-Version%206-0.pdf" class="xref attachment">OpenMP 6.0</a>,&#8230;&#8203;</p>
 </div>
-<div class="paragraph">
-<p><a href="_attachments/KokkosSession1.pdf" class="xref attachment">Kokkos Session 1</a>,
-<a href="_attachments/KokkosSession2.pdf" class="xref attachment">Kokkos Session 2</a>,
-<a href="_attachments/KokkosSession3.pdf" class="xref attachment">Kokkos Session 3</a>,&#8230;&#8203;</p>
-</div>
 </div>
 </div>
 <div class="sidebarblock">
@@ -765,14 +906,13 @@ MathJax.Hub.Config({
                 <img src="../_/img/cemosis-logo.svg" alt="Cemosis logo" height="50">
             </a>
         </div>
-        <span style="font-size: 0.8rem; color: #9e9e9e">© 2025 <a href="https://www.cemosis.fr" style="text-decoration: underline;">Cemosis</a>, Université de Strasbourg</span>
+        <span style="font-size: 0.8rem; color: #9e9e9e">© 2026 <a href="https://www.cemosis.fr" style="text-decoration: underline;">Cemosis</a>, Université de Strasbourg</span>
     </div>
 </footer>
-<script id="site-script" src="../_/js/site.js" data-ui-root-path="../_"></script>
+<script id="site-script" data-search="pagefind" src="../_/js/site.js" data-site-url="https://feelpp.github.io/course-parallel-programming" data-site-root-path=".." data-ui-root-path="../_"></script>
 
 
-<script async src="../_/js/vendor/fontawesome-icon-defs.js"></script>
-<script async src="../_/js/vendor/fontawesome.js"></script>
+<!-- Font Awesome JS removed to use webfont icons only -->
 <script async src="../_/js/vendor/highlight.js"></script>
 
 
