@@ -1,18 +1,15 @@
 = Antora environment
 
-Antora is our static website generator. 
-We use it to generate the documentation of the project 
-It is part of the documentation of docs.feelpp.org[{feelpp} docs] website.
+Use Node.js 22 from the root of the course repository.
+The build uses Antora 3.2.3 and generates a Pagefind index for this course.
 
-.To generate the documentation
 [source,shell]
 ----
- $ npm install # <1>
- $ npm run antora # <2>
- $ npm run start # <3>
+npm ci
+npm run antora
+npm run check:search
+npm run start
 ----
-<1> Install the dependencies
-<2> Generate the documentation
-<3> Serve the documentation, the url is provided in the console
 
-include::antora-ui::partial$antora.adoc[leveloffset=+1]
+Open the local address displayed in the terminal.
+The https://feelpp.github.io/antora-ui/feelpp-antora-ui/index.html[Feel++ Antora UI guide] covers notebooks, navigation and interactive components.

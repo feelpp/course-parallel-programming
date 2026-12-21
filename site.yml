@@ -1,13 +1,10 @@
 site:
   title: Parallel Programming
-  url: https://feelpp.github.io/parallel-programming/
+  url: https://feelpp.github.io/course-parallel-programming/
   start_page: parallel-programming::index.adoc
 content:
   sources:
   - url: .
-    branches: HEAD
-    start_path: docs
-  - url: https://github.com/feelpp/antora-ui
     branches: HEAD
     start_path: docs
 ui:
@@ -21,6 +18,9 @@ output:
 antora:
   extensions:
   - '@antora/collector-extension'
+  - require: '@feelpp/antora-extensions/src/pagefind'
+    pagefind:
+      force_language: en
 asciidoc:
   attributes:
     project_name: Parallel Programming

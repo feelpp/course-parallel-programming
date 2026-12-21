@@ -1,4 +1,6 @@
-image::Begin001.jpg[xref=#fragment_000_000,scaledwidth=50%]
+= Introduction to parallel programming
+
+image::Begin001.jpg[Parallel programming,scaledwidth=50%]
 
 ifeval::["{project_name}" == "Parallel Programming"]
 [.lead]
